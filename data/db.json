@@ -1,0 +1,78 @@
+{
+  "usuarios": [
+    {
+      "nombre": "imanol",
+      "email": "prueba@gmail.com",
+      "password": "b9b5dd7313ad963ceb2bd02fc0b0091c:dfe11ea39a15399a10711c6dc60388499dc62966bb371f1e5d8e0c1b6173527a8c783f5ac9521e2add1fd4ae4abcfe6c35c4111196c9e88ef2a4abdc142038ef",
+      "creado": "2026-12-09T15:30:53.149Z"
+    }
+  ],
+  "sesiones": {
+    "d0a9fe1c96c86baa3f87feb8cb090c52d2392adbb6871a64c1775d8a01526de6": {
+      "email": "prueba@gmail.com",
+      "creada": "2026-12-09T15:30:53.149Z"
+    }
+  },
+  "pedidos": [
+    {
+      "id": "e39f687e-fe27-4254-ad74-8721ce751e41",
+      "email": "prueba@gmail.com",
+      "fecha": "2026-12-09T16:12:38.884Z",
+      "lineas": [
+        {
+          "refArticulo": "403091",
+          "descripcion": "J.S. SATÉN LISTADO 300H ",
+          "descTalla": "135/140 cm",
+          "descColor": "PERLA",
+          "pvp": 113.41,
+          "cantidad": 1,
+          "subtotal": 113.41
+        },
+        {
+          "refArticulo": "477143",
+          "descripcion": "J.S. SATÉN LISO 300H BIES",
+          "descTalla": "90 cm",
+          "descColor": "BEIGE-NATURAL",
+          "pvp": 86.1,
+          "cantidad": 1,
+          "subtotal": 86.1
+        }
+      ],
+      "total": 199.51
+    },
+    {
+      "id": "18b5aec4-69f0-4b69-b4d6-662318f88b89",
+      "email": "prueba@gmail.com",
+      "fecha": "2026-12-09T16:45:37.985Z",
+      "lineas": [
+        {
+          "refArticulo": "62005",
+          "descripcion": "F. ALMOHADAS COMBI 100% LISO 200H BIES",
+          "descTalla": "45x125 cm",
+          "descColor": "VISON",
+          "pvp": 10.63,
+          "cantidad": 1,
+          "subtotal": 10.63
+        }
+      ],
+      "total": 10.63
+    },
+    {
+      "id": "9e405160-2a1d-4b8f-91c6-662db10f4475",
+      "email": "prueba@gmail.com",
+      "fecha": "2026-12-09T16:45:49.065Z",
+      "lineas": [
+        {
+          "refArticulo": "62005",
+          "descripcion": "F. ALMOHADAS COMBI 100% LISO 200H BIES",
+          "descTalla": "45x125 cm",
+          "descColor": "VISON",
+          "pvp": 10.63,
+          "cantidad": 3,
+          "subtotal": 31.89
+        }
+      ],
+      "total": 31.89
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Textil</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabecera y botones del carrito y del usuario -->
+  <header>
+    <h1>Catálogo Textil</h1>
+    <div class="acciones-cabecera">
+      <button id="carrito">Carrito (0)</button>
+      <button id="usuario">Iniciar sesión</button>
+    </div>
+  </header>
+
+  <!-- Menú lateral de familias -->
+  <div class="layout">
+    <nav id="familias"></nav>
+
+    <main class="contenido">
+      <div id="subfamilias"></div>
+      <section id="productos" class="grid"></section>
+    </main>
+  </div>
+
+  <!-- Panel del carrito -->
+  <aside id="panel-carrito" class="oculto">
+    <div class="panel-cabecera">
+      <h2>Tu carrito</h2>
+      <button id="cerrar-carrito">×</button>
+    </div>
+    <div id="lineas-carrito"></div>
+    <p id="total-carrito"></p>
+    <p id="mensaje-carrito"></p>
+    <button id="finalizar-compra">Finalizar compra</button>
+  </aside>
+
+  <!-- Panel de usuario -->
+  <aside id="panel-usuario" class="oculto">
+    <div class="panel-cabecera">
+      <h2 id="titulo-usuario">Iniciar sesión</h2>
+      <button id="cerrar-usuario">×</button>
+    </div>
+
+    <!-- formulario para login y registro -->
+    <form id="form-usuario">
+      <label id="campo-nombre" class="oculto">Nombre
+        <input name="nombre" type="text" autocomplete="name">
+      </label>
+      <label>Email
+        <input name="email" type="email" required autocomplete="email">
+      </label>
+      <label>Contraseña
+        <input name="password" type="password" required autocomplete="current-password">
+      </label>
+      <p id="mensaje-usuario"></p>
+      <button type="submit" id="enviar-usuario">Entrar</button>
+      <p class="cambio-modo">
+        <span id="texto-cambio">¿No tienes cuenta?</span>
+        <button type="button" id="cambio-modo">Regístrate</button>
+      </p>
+    </form>
+
+    <!-- Se muestra en lugar del formulario cuando hay sesión iniciada -->
+    <div id="sesion-abierta" class="oculto">
+      <p id="saludo"></p>
+      <h3>Mis pedidos</h3>
+      <div id="lista-pedidos"></div>
+      <button id="boton-cerrar-sesion">Cerrar sesión</button>
+    </div>
+  </aside>
+
+  <script src="js/api.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/usuario.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
